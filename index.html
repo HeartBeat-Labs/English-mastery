@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0b0f17" />
+  <title>English PYQs</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="theme-dark">
+  <div id="app" class="app-shell">
+    <header id="topbar" class="topbar">
+      <button id="backBtn" class="btn btn-secondary" type="button" hidden>Back</button>
+      <h1 id="pageTitle" class="page-title">English PYQs</h1>
+      <div id="topbarMeta" class="topbar-meta" aria-live="polite"></div>
+    </header>
+
+    <main id="viewContainer" class="view-container" aria-live="polite">
+      <div id="loadingState" class="notice-box" role="status">Loading English PYQs...</div>
+    </main>
+
+    <noscript>
+      <div class="notice-box" role="alert">
+        JavaScript is required to run English PYQs. Enable JavaScript and reload the page.
+      </div>
+    </noscript>
+  </div>
+
+  <div id="dialogBackdrop" class="dialog-backdrop" hidden>
+    <div
+      id="dialogBox"
+      class="dialog-box"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="dialogTitle"
+      aria-describedby="dialogMessage"
+    >
+      <div class="dialog-header">
+        <h2 id="dialogTitle" class="dialog-title"></h2>
+        <button
+          id="dialogCloseBtn"
+          class="btn btn-icon"
+          type="button"
+          aria-label="Close dialog"
+        >&times;</button>
+      </div>
+      <p id="dialogMessage" class="dialog-message"></p>
+      <div id="dialogActions" class="dialog-actions"></div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
